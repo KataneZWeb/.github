@@ -4,7 +4,9 @@
 
 # KataneZWeb
 
-**Qui trovi i progetti software di KataneZWeb.**
+**Siti web, app e grafica.**
+
+Una raccolta dei miei progetti personali.
 
 </div>
 
